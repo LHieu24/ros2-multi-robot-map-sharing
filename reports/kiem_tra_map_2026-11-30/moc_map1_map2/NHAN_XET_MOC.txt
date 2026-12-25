@@ -1,0 +1,13 @@
+ĐỐI CHIẾU MỐC CHỌN THỦ CÔNG P01–P03 — 30/11/2026
+
+Chiều: map robot1 -> map robot2. Ma trận đã lưu được đối chiếu với registry hiện tại và còn tương thích. Không fit lại theo các mốc đánh giá.
+P01: sai lệch 0.242204 m (24.22 cm).
+P02: sai lệch 0.305870 m (30.59 cm).
+P03: sai lệch 0.519137 m (51.91 cm).
+
+Trung bình: 0.355737 m. Trung vị: 0.305870 m. RMSE: 0.374932 m.
+
+Phương pháp: người vận hành chọn riêng góc cố định tương ứng trên mỗi map qua Publish Point. Tính điểm map1 sau chuyển, trừ tọa độ chọn riêng trên map2 và lấy chuẩn Euclid theo x/y. Tọa độ z gốc được giữ trong tệp nhưng không dùng ở mô hình 2D.
+Các sai lệch gồm ảnh hưởng quan hệ, hình học hai map và độ không đảm bảo nhấp điểm chưa lượng hóa. Tính tương ứng vật lý của mốc do người vận hành xác nhận, chưa có ảnh từng điểm để kiểm tra độc lập. Không gọi đây là độ chính xác tuyệt đối ngoài thực địa hoặc riêng sai số thuật toán. Không loại P03 vì giá trị lớn và không sửa tọa độ để giảm sai lệch.
+P01 đã có lần chọn lại; P03 map2 cũng được chọn lại theo yêu cầu. Bản trước giữ tại du_phong/, không trộn các lần chọn vào bảng chính. Ba mốc thuộc một quan hệ đã cố định, không phải ba lần khởi tạo độc lập. Cần ghi số mốc N=3 khi báo thống kê, không suy hiệu năng tổng quát từ một bộ này.
+Ảnh mốc: chưa nhận đủ ảnh RViz điểm nhấp của từng map. Tệp tọa độ và kết quả được lưu; chưa sửa nguồn khóa luận hoặc main.pdf.

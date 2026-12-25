@@ -1,0 +1,34 @@
+{
+  "source": "robot1",
+  "target": "robot2",
+  "path": [
+    "robot1",
+    "robot2"
+  ],
+  "convention": "T_target_source",
+  "matrix": [
+    [
+      0.999514729915025,
+      -0.031149714009840068,
+      -0.018580864865853197
+    ],
+    [
+      0.031149714009840068,
+      0.999514729915025,
+      0.0058429725621399475
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "source_map_version": {
+    "yaml": "3311867f607345ce6ee738a8edd98129adc61b2cd51f27db9487d95fe8216333",
+    "image": "547bd4a6942628437cde510880f47d35eafd86520a02f7ef96e2a1173033ae68"
+  },
+  "target_map_version": {
+    "yaml": "54bca9d5d5dc50b4d71a8eac269bf066036c740b79a156a99ac0e940dd7ae378",
+    "image": "8d064a52078622b66b5919eb6f8b673b64ac187079a8ae6620ec505cd7884326"
+  }
+}

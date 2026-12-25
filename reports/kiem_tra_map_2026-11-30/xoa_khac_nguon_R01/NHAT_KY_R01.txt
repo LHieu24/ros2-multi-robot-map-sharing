@@ -1,0 +1,7 @@
+THỬ XÓA KHÁC NGUỒN R01 — CHƯA THỰC HIỆN
+Mục tiêu: robot1 phát OCC để thêm; sau đó robot2 phát FREE để xóa. Người vận hành nhấc hộp; robot2 không tự di chuyển/nhấc hộp.
+Pha A: chỉ pipeline robot1 hoạt động, pipeline robot2/3 không phát bằng chứng. Bật recorder trước thêm vật, giữ nguyên map/quan hệ/manager.
+Pha B: sau khi shared có vật, dừng riêng pipeline robot1, không dừng manager/bridge. Nhấc vật và bảo đảm vùng đó được robot2 quan sát. Bật pipeline robot2; giữ pipeline robot1/3 tắt. Không dùng service xóa/reset hoặc TTL để tạo kết quả.
+Phải kiểm tra bag có robot1 OCC trước; sau mốc dừng không còn robot1 OCC/FREE mới, robot2 có FREE phù hợp tại đúng ô, shared xóa. Không suy từ tổng FREE hoặc new_points=0 thành xóa đủ ô. Nếu chưa xóa giữ nguyên dữ liệu lỗi.
+Ảnh: trước đặt; robot1 marker có vật; shared có vật; sau dừng robot1 chưa có robot2 FREE nếu ghi được; robot2 FREE sau nhấc; shared sau xóa. Không gán ảnh sáng nay thành ảnh cùng R01.
+Chưa sửa main.pdf hoặc mã vận hành.

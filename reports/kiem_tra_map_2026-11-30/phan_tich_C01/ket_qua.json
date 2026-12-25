@@ -1,0 +1,169 @@
+{
+  "snapshot_count_changes": {
+    "/shared_obstacles": [
+      {
+        "receipt_ns": 1796018110773368684,
+        "stamp_ns": 1796018105794284657,
+        "count": 0
+      },
+      {
+        "receipt_ns": 1796018145794441523,
+        "stamp_ns": 1796018145794104097,
+        "count": 11
+      },
+      {
+        "receipt_ns": 1796018235794453051,
+        "stamp_ns": 1796018235794081693,
+        "count": 12
+      },
+      {
+        "receipt_ns": 1796018330794324586,
+        "stamp_ns": 1796018330794088594,
+        "count": 6
+      },
+      {
+        "receipt_ns": 1796018385794218621,
+        "stamp_ns": 1796018385794036742,
+        "count": 4
+      },
+      {
+        "receipt_ns": 1796018395794718843,
+        "stamp_ns": 1796018395794355372,
+        "count": 0
+      }
+    ],
+    "/robot2/shared_obstacles": [
+      {
+        "receipt_ns": 1796018110843792798,
+        "stamp_ns": 1796018110794081122,
+        "count": 0
+      },
+      {
+        "receipt_ns": 1796018145800019067,
+        "stamp_ns": 1796018145794104097,
+        "count": 24
+      },
+      {
+        "receipt_ns": 1796018235800323694,
+        "stamp_ns": 1796018235794081693,
+        "count": 26
+      },
+      {
+        "receipt_ns": 1796018330799770466,
+        "stamp_ns": 1796018330794088594,
+        "count": 14
+      },
+      {
+        "receipt_ns": 1796018386094199076,
+        "stamp_ns": 1796018385794036742,
+        "count": 10
+      },
+      {
+        "receipt_ns": 1796018395805630135,
+        "stamp_ns": 1796018395794355372,
+        "count": 0
+      }
+    ]
+  },
+  "global_costmap_full_messages": 229,
+  "receiver_snapshot_messages": 73,
+  "roi_definition": "Union of all robot2 shared pose positions during C01, mapped to each full global costmap; descriptive region, not independent ground truth",
+  "roi_unique_pose_positions": 26,
+  "phases": {
+    "before_first_shared": {
+      "costmap_messages": 23,
+      "roi_max_values": [
+        0
+      ],
+      "first_sample": {
+        "receipt_ns": 1796018110763190741,
+        "stamp_ns": 1796018108968477397,
+        "frame": "map",
+        "roi_cells": 26,
+        "roi_max": 0,
+        "roi_min": 0,
+        "roi_lethal_100": 0,
+        "roi_cost_99plus": 0,
+        "latest_shared_count": null
+      },
+      "last_sample": {
+        "receipt_ns": 1796018144969038220,
+        "stamp_ns": 1796018144968748567,
+        "frame": "map",
+        "roi_cells": 26,
+        "roi_max": 0,
+        "roi_min": 0,
+        "roi_lethal_100": 0,
+        "roi_cost_99plus": 0,
+        "latest_shared_count": 0
+      }
+    },
+    "while_shared_present": {
+      "costmap_messages": 155,
+      "roi_max_values": [
+        100
+      ],
+      "first_sample": {
+        "receipt_ns": 1796018146968267477,
+        "stamp_ns": 1796018146968148423,
+        "frame": "map",
+        "roi_cells": 26,
+        "roi_max": 100,
+        "roi_min": 100,
+        "roi_lethal_100": 26,
+        "roi_cost_99plus": 26,
+        "latest_shared_count": 24
+      },
+      "last_sample": {
+        "receipt_ns": 1796018388968405034,
+        "stamp_ns": 1796018388968229510,
+        "frame": "map",
+        "roi_cells": 26,
+        "roi_max": 100,
+        "roi_min": 92,
+        "roi_lethal_100": 12,
+        "roi_cost_99plus": 24,
+        "latest_shared_count": 10
+      }
+    },
+    "after_final_empty_shared": {
+      "costmap_messages": 47,
+      "roi_max_values": [
+        0
+      ],
+      "first_sample": {
+        "receipt_ns": 1796018395970216630,
+        "stamp_ns": 1796018395969800278,
+        "frame": "map",
+        "roi_cells": 26,
+        "roi_max": 0,
+        "roi_min": 0,
+        "roi_lethal_100": 0,
+        "roi_cost_99plus": 0,
+        "latest_shared_count": 0
+      },
+      "last_sample": {
+        "receipt_ns": 1796018470970598691,
+        "stamp_ns": 1796018470969998735,
+        "frame": "map",
+        "roi_cells": 26,
+        "roi_max": 0,
+        "roi_min": 0,
+        "roi_lethal_100": 0,
+        "roi_cost_99plus": 0,
+        "latest_shared_count": 0
+      }
+    }
+  },
+  "navigation_status_messages": {
+    "READY": 1444
+  },
+  "bridge_last": "READY reference=robot1; connected=['robot1', 'robot2', 'robot3']; waiting=[]; forwarded_pairs={'robot1': 505, 'robot2': 508, 'robot3': 0}; snapshots=515",
+  "limitations": [
+    "Full costmap and shared co-occur; cannot isolate shared from direct scan or other sources using these data alone.",
+    "No OccupancyGridUpdate messages; analysis uses recorded full OccupancyGrid snapshots.",
+    "No odom/action-status/plan in this bag, so no navigation completion-time or executed-distance claim.",
+    "Perceived removal event is not independently timestamped.",
+    "Read-only offline analysis; no ROS nodes/goals/playback."
+  ]
+}

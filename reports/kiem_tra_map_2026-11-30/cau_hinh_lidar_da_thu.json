@@ -1,0 +1,35 @@
+{
+  "robot1": {
+    "channel_type": "serial",
+    "serial_port": "/dev/RPLIDAR",
+    "serial_baudrate": 115200,
+    "frame_id": "rplidar_link",
+    "angle_compensate": true,
+    "inverted": false,
+    "scan_mode": "",
+    "topic_name": "scan",
+    "use_sim_time": false
+  },
+  "robot2": {
+    "channel_type": "serial",
+    "serial_port": "/dev/RPLIDAR",
+    "serial_baudrate": 115200,
+    "frame_id": "rplidar_link",
+    "angle_compensate": true,
+    "inverted": false,
+    "scan_mode": "",
+    "topic_name": "scan",
+    "use_sim_time": false
+  },
+  "robot3": {
+    "channel_type": "serial",
+    "serial_port": "/dev/RPLIDAR",
+    "serial_baudrate": 115200,
+    "frame_id": "rplidar_link",
+    "angle_compensate": true,
+    "inverted": false,
+    "scan_mode": "",
+    "topic_name": "scan",
+    "use_sim_time": false
+  }
+}

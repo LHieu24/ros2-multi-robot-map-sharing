@@ -1,0 +1,101 @@
+{
+  "trials": [
+    {
+      "mode": "OFF",
+      "goal_id": "af0769bf13a91ed665a659ed10981ba7",
+      "start_receipt_ns": 1796019228569715172,
+      "end_receipt_ns": 1796019267950453076,
+      "terminal_status": "ABORTED",
+      "elapsed_to_terminal_s": 39.380737904,
+      "odom": {
+        "samples": 788,
+        "frame": "odom",
+        "length_m": 7.527390185526225,
+        "max_step_m": 0.013613335180539563,
+        "max_sample_gap_s": 0.093307766,
+        "first_sample_ns": 1796019228575418314,
+        "last_sample_ns": 1796019267938540556,
+        "requested_start_ns": 1796019228569715172,
+        "requested_end_ns": 1796019267950453076,
+        "time_field": "receipt_ns",
+        "note": "Odometry-based estimate; check jumps, resets and sampling gaps. This does not certify goal completion."
+      },
+      "start_map_xy_rounded_log": [
+        1.78,
+        -9.22
+      ],
+      "goal_map_xy_rounded_log": [
+        0.36,
+        -1.72
+      ],
+      "scope": "Time to recorded terminal status by same recorder clock; odometry estimate over same interval, not external ground truth."
+    },
+    {
+      "mode": "OFF",
+      "goal_id": "9af8bde4cc269ed01b4db2386f5b6dc5",
+      "start_receipt_ns": 1796019267939657486,
+      "end_receipt_ns": 1796019315090264800,
+      "terminal_status": "SUCCEEDED",
+      "elapsed_to_terminal_s": 47.150607314,
+      "odom": {
+        "samples": 943,
+        "frame": "odom",
+        "length_m": 7.029308773491068,
+        "max_step_m": 0.013770347495449161,
+        "max_sample_gap_s": 0.118113115,
+        "first_sample_ns": 1796019267971072114,
+        "last_sample_ns": 1796019315082792798,
+        "requested_start_ns": 1796019267939657486,
+        "requested_end_ns": 1796019315090264800,
+        "time_field": "receipt_ns",
+        "note": "Odometry-based estimate; check jumps, resets and sampling gaps. This does not certify goal completion."
+      },
+      "start_map_xy_rounded_log": [
+        0.52,
+        -1.88
+      ],
+      "goal_map_xy_rounded_log": [
+        1.63,
+        -8.81
+      ],
+      "scope": "Time to recorded terminal status by same recorder clock; odometry estimate over same interval, not external ground truth."
+    },
+    {
+      "mode": "ON",
+      "goal_id": "e6c8d9199c2460df695bb727f42b9161",
+      "start_receipt_ns": 1796019581571776031,
+      "end_receipt_ns": 1796019620932586274,
+      "terminal_status": "SUCCEEDED",
+      "elapsed_to_terminal_s": 39.360810243,
+      "odom": {
+        "samples": 788,
+        "frame": "odom",
+        "length_m": 6.522834159827561,
+        "max_step_m": 0.013702468033713722,
+        "max_sample_gap_s": 0.166022424,
+        "first_sample_ns": 1796019581574292853,
+        "last_sample_ns": 1796019620914718808,
+        "requested_start_ns": 1796019581571776031,
+        "requested_end_ns": 1796019620932586274,
+        "time_field": "receipt_ns",
+        "note": "Odometry-based estimate; check jumps, resets and sampling gaps. This does not certify goal completion."
+      },
+      "start_map_xy_rounded_log": [
+        1.83,
+        -8.79
+      ],
+      "goal_map_xy_rounded_log": [
+        0.49,
+        -2.49
+      ],
+      "scope": "Time to recorded terminal status by same recorder clock; odometry estimate over same interval, not external ground truth."
+    }
+  ],
+  "comparison_valid": false,
+  "reasons": [
+    "OFF outward goal was preempted by return goal and terminated ABORTED; do not treat as successful completed run.",
+    "Start and goal positions differ across outward OFF and ON; no controlled OFF/ON performance conclusion.",
+    "No proof here that robot2 was blind to the obstacle or that shared uniquely caused avoidance."
+  ],
+  "runtime_modified": false
+}

@@ -1,0 +1,5 @@
+HT04: NPZ khớp toàn bộ scan_stamps_ns của encounter_ab2c7a31f3644960a23aa04ff67b45a7; dùng 8 cặp training, phép relative_base_matrix đã lưu. Trước đăng ký chỉ chồng số tọa độ, chưa cùng hệ.
+HT05: Ba cạnh trực tiếp ACCEPTED phiên sáng; không minh chứng phép thử chỉ có hai cạnh gián tiếp.
+HT09: Ma trận map-map từ cùng encounter; khác phép thân-thân ở HT04.
+TN06: CSV mốc thủ công, không phải ground truth thực địa.
+Chỉ dựng hình từ dữ liệu lưu; không chạy lại tối ưu hoặc sửa main.pdf.

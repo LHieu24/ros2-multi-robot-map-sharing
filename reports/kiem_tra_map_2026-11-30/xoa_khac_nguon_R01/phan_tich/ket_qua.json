@@ -1,0 +1,509 @@
+{
+  "topics": {
+    "/robot1/shared_obstacles": {
+      "messages": 122,
+      "first_s": 0.0,
+      "last_s": 601.808703501,
+      "nonempty": 111,
+      "changes": [
+        {
+          "elapsed_s": 0.0,
+          "count": 0
+        },
+        {
+          "elapsed_s": 21.809297322,
+          "count": 11
+        },
+        {
+          "elapsed_s": 26.809551084,
+          "count": 12
+        },
+        {
+          "elapsed_s": 146.810289911,
+          "count": 13
+        },
+        {
+          "elapsed_s": 571.812026771,
+          "count": 5
+        },
+        {
+          "elapsed_s": 576.810887096,
+          "count": 0
+        }
+      ]
+    },
+    "/robot2/shared_obstacles": {
+      "messages": 122,
+      "first_s": 0.002030572,
+      "last_s": 601.808884629,
+      "nonempty": 111,
+      "changes": [
+        {
+          "elapsed_s": 0.002030572,
+          "count": 0
+        },
+        {
+          "elapsed_s": 21.810748112,
+          "count": 26
+        },
+        {
+          "elapsed_s": 26.811049859,
+          "count": 27
+        },
+        {
+          "elapsed_s": 146.812096859,
+          "count": 28
+        },
+        {
+          "elapsed_s": 571.813338857,
+          "count": 12
+        },
+        {
+          "elapsed_s": 576.811142046,
+          "count": 0
+        }
+      ]
+    },
+    "/shared_obstacles": {
+      "messages": 122,
+      "first_s": 0.126992843,
+      "last_s": 601.804868639,
+      "nonempty": 111,
+      "changes": [
+        {
+          "elapsed_s": 0.126992843,
+          "count": 0
+        },
+        {
+          "elapsed_s": 21.805107174,
+          "count": 11
+        },
+        {
+          "elapsed_s": 26.804985653,
+          "count": 12
+        },
+        {
+          "elapsed_s": 146.805076378,
+          "count": 13
+        },
+        {
+          "elapsed_s": 571.804989944,
+          "count": 5
+        },
+        {
+          "elapsed_s": 576.805172995,
+          "count": 0
+        }
+      ]
+    },
+    "/robot1/occupied_region": {
+      "messages": 100,
+      "first_s": 11.633376958,
+      "last_s": 512.680898653,
+      "nonempty": 99,
+      "changes": [
+        {
+          "elapsed_s": 11.633376958,
+          "count": 0
+        },
+        {
+          "elapsed_s": 16.698656833,
+          "count": 11
+        },
+        {
+          "elapsed_s": 21.783675438,
+          "count": 12
+        },
+        {
+          "elapsed_s": 57.133378885,
+          "count": 10
+        },
+        {
+          "elapsed_s": 62.235440398,
+          "count": 12
+        },
+        {
+          "elapsed_s": 138.286858398,
+          "count": 11
+        },
+        {
+          "elapsed_s": 143.324032759,
+          "count": 13
+        },
+        {
+          "elapsed_s": 148.383644752,
+          "count": 12
+        },
+        {
+          "elapsed_s": 168.73042819,
+          "count": 13
+        },
+        {
+          "elapsed_s": 173.734207594,
+          "count": 12
+        },
+        {
+          "elapsed_s": 199.181267831,
+          "count": 13
+        },
+        {
+          "elapsed_s": 209.378918711,
+          "count": 12
+        },
+        {
+          "elapsed_s": 234.639125075,
+          "count": 9
+        },
+        {
+          "elapsed_s": 239.639780789,
+          "count": 12
+        },
+        {
+          "elapsed_s": 269.943473497,
+          "count": 13
+        },
+        {
+          "elapsed_s": 275.028441587,
+          "count": 12
+        },
+        {
+          "elapsed_s": 315.489845189,
+          "count": 13
+        },
+        {
+          "elapsed_s": 320.494697156,
+          "count": 12
+        },
+        {
+          "elapsed_s": 350.786100623,
+          "count": 11
+        },
+        {
+          "elapsed_s": 355.799587308,
+          "count": 13
+        },
+        {
+          "elapsed_s": 360.891238731,
+          "count": 12
+        },
+        {
+          "elapsed_s": 396.435172189,
+          "count": 11
+        },
+        {
+          "elapsed_s": 401.435610806,
+          "count": 12
+        },
+        {
+          "elapsed_s": 411.535035431,
+          "count": 11
+        },
+        {
+          "elapsed_s": 426.741224972,
+          "count": 12
+        },
+        {
+          "elapsed_s": 436.983216626,
+          "count": 11
+        },
+        {
+          "elapsed_s": 442.084190118,
+          "count": 13
+        },
+        {
+          "elapsed_s": 447.09487841,
+          "count": 10
+        },
+        {
+          "elapsed_s": 452.193065919,
+          "count": 12
+        },
+        {
+          "elapsed_s": 462.282398935,
+          "count": 11
+        },
+        {
+          "elapsed_s": 472.288967688,
+          "count": 12
+        },
+        {
+          "elapsed_s": 502.606597475,
+          "count": 11
+        },
+        {
+          "elapsed_s": 507.609347148,
+          "count": 13
+        },
+        {
+          "elapsed_s": 512.680898653,
+          "count": 12
+        }
+      ]
+    },
+    "/robot1/free_region": {
+      "messages": 100,
+      "first_s": 11.678798469,
+      "last_s": 512.71714036,
+      "nonempty": 100,
+      "changes": []
+    },
+    "/shared_input/robot1/occupied_region": {
+      "messages": 100,
+      "first_s": 12.355167443,
+      "last_s": 513.167849862,
+      "nonempty": 99,
+      "changes": [
+        {
+          "elapsed_s": 12.355167443,
+          "count": 0
+        },
+        {
+          "elapsed_s": 17.187275621,
+          "count": 11
+        },
+        {
+          "elapsed_s": 22.236244854,
+          "count": 12
+        },
+        {
+          "elapsed_s": 57.561148656,
+          "count": 10
+        },
+        {
+          "elapsed_s": 62.715097955,
+          "count": 12
+        },
+        {
+          "elapsed_s": 138.810175866,
+          "count": 11
+        },
+        {
+          "elapsed_s": 143.778948787,
+          "count": 13
+        },
+        {
+          "elapsed_s": 148.849372745,
+          "count": 12
+        },
+        {
+          "elapsed_s": 169.181308725,
+          "count": 13
+        },
+        {
+          "elapsed_s": 174.197357577,
+          "count": 12
+        },
+        {
+          "elapsed_s": 199.677136559,
+          "count": 13
+        },
+        {
+          "elapsed_s": 209.824205713,
+          "count": 12
+        },
+        {
+          "elapsed_s": 235.094120305,
+          "count": 9
+        },
+        {
+          "elapsed_s": 240.09059293,
+          "count": 12
+        },
+        {
+          "elapsed_s": 270.398469547,
+          "count": 13
+        },
+        {
+          "elapsed_s": 275.480992625,
+          "count": 12
+        },
+        {
+          "elapsed_s": 315.988763023,
+          "count": 13
+        },
+        {
+          "elapsed_s": 320.958190712,
+          "count": 12
+        },
+        {
+          "elapsed_s": 351.261395179,
+          "count": 11
+        },
+        {
+          "elapsed_s": 356.247969661,
+          "count": 13
+        },
+        {
+          "elapsed_s": 361.350693355,
+          "count": 12
+        },
+        {
+          "elapsed_s": 396.952453472,
+          "count": 11
+        },
+        {
+          "elapsed_s": 401.912042935,
+          "count": 12
+        },
+        {
+          "elapsed_s": 411.98889847,
+          "count": 11
+        },
+        {
+          "elapsed_s": 427.208787789,
+          "count": 12
+        },
+        {
+          "elapsed_s": 437.439535867,
+          "count": 11
+        },
+        {
+          "elapsed_s": 442.540546991,
+          "count": 13
+        },
+        {
+          "elapsed_s": 447.558201982,
+          "count": 10
+        },
+        {
+          "elapsed_s": 452.661559369,
+          "count": 12
+        },
+        {
+          "elapsed_s": 462.806981389,
+          "count": 11
+        },
+        {
+          "elapsed_s": 472.740488699,
+          "count": 12
+        },
+        {
+          "elapsed_s": 503.10633648,
+          "count": 11
+        },
+        {
+          "elapsed_s": 508.151307566,
+          "count": 13
+        },
+        {
+          "elapsed_s": 513.167849862,
+          "count": 12
+        }
+      ]
+    },
+    "/shared_input/robot1/free_region": {
+      "messages": 100,
+      "first_s": 12.390720203,
+      "last_s": 513.189660399,
+      "nonempty": 100,
+      "changes": []
+    },
+    "/robot2/occupied_region": {
+      "messages": 10,
+      "first_s": 554.941339508,
+      "last_s": 600.498019095,
+      "nonempty": 0,
+      "changes": [
+        {
+          "elapsed_s": 554.941339508,
+          "count": 0
+        }
+      ]
+    },
+    "/robot2/free_region": {
+      "messages": 10,
+      "first_s": 554.987257178,
+      "last_s": 600.547495835,
+      "nonempty": 10,
+      "changes": []
+    },
+    "/shared_input/robot2/occupied_region": {
+      "messages": 10,
+      "first_s": 555.719260653,
+      "last_s": 601.471367681,
+      "nonempty": 0,
+      "changes": [
+        {
+          "elapsed_s": 555.719260653,
+          "count": 0
+        }
+      ]
+    },
+    "/shared_input/robot2/free_region": {
+      "messages": 10,
+      "first_s": 555.74775864,
+      "last_s": 601.540293991,
+      "nonempty": 10,
+      "changes": []
+    }
+  },
+  "reference_cells_ever_present": 13,
+  "last_nonempty_reference_s": 571.804989944,
+  "first_empty_after_s": 576.805172995,
+  "robot2_free_hits_before_empty": {
+    "(0.032, -1.679)": [
+      566.319804885,
+      571.306694066,
+      576.187346612
+    ],
+    "(-0.118, -1.679)": [
+      566.319804885,
+      571.306694066,
+      576.187346612
+    ],
+    "(-0.268, -1.729)": [
+      571.306694066,
+      576.187346612
+    ],
+    "(-0.118, -1.729)": [
+      566.319804885,
+      571.306694066,
+      576.187346612
+    ],
+    "(-0.068, -1.679)": [
+      566.319804885,
+      571.306694066,
+      576.187346612
+    ],
+    "(-0.318, -1.779)": [
+      571.306694066,
+      576.187346612
+    ],
+    "(-0.218, -1.729)": [
+      571.306694066,
+      576.187346612
+    ],
+    "(-0.418, -1.779)": [
+      566.319804885,
+      571.306694066,
+      576.187346612
+    ],
+    "(-0.068, -1.729)": [
+      566.319804885,
+      571.306694066,
+      576.187346612
+    ],
+    "(-0.018, -1.679)": [
+      566.319804885,
+      571.306694066,
+      576.187346612
+    ],
+    "(-0.268, -1.779)": [
+      571.306694066,
+      576.187346612
+    ],
+    "(-0.168, -1.729)": [
+      571.306694066,
+      576.187346612
+    ],
+    "(-0.368, -1.779)": [
+      566.319804885,
+      571.306694066,
+      576.187346612
+    ]
+  },
+  "limitations": [
+    "Receipt times relative to first recorded PoseArray; not physical removal latency.",
+    "No live nodes or playback used. Attribution based on recorded source evidence and snapshot sequence."
+  ]
+}

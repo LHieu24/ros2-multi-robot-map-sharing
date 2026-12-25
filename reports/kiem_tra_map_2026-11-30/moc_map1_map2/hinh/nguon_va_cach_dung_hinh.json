@@ -1,0 +1,110 @@
+[
+  {
+    "file": "TN02_P01_robot1_can_canh.png",
+    "robot": "robot1",
+    "landmark": "P01",
+    "recorded_xy_m": [
+      -1.9376498460769653,
+      -4.269284248352051
+    ],
+    "source_map": "map_robot1.pgm",
+    "source_sha256": "547bd4a6942628437cde510880f47d35eafd86520a02f7ef96e2a1173033ae68",
+    "crop_source_pixels": [
+      0,
+      91,
+      40,
+      131
+    ],
+    "note": "Cross marks recorded manually selected xy. Does not infer ground truth or shift point onto wall. Original map pixels enlarged with nearest-neighbor."
+  },
+  {
+    "file": "TN02_P02_robot1_can_canh.png",
+    "robot": "robot1",
+    "landmark": "P02",
+    "recorded_xy_m": [
+      2.9065420627593994,
+      -6.208084583282471
+    ],
+    "source_map": "map_robot1.pgm",
+    "source_sha256": "547bd4a6942628437cde510880f47d35eafd86520a02f7ef96e2a1173033ae68",
+    "crop_source_pixels": [
+      97,
+      130,
+      137,
+      170
+    ],
+    "note": "Cross marks recorded manually selected xy. Does not infer ground truth or shift point onto wall. Original map pixels enlarged with nearest-neighbor."
+  },
+  {
+    "file": "TN02_P03_robot1_can_canh.png",
+    "robot": "robot1",
+    "landmark": "P03",
+    "recorded_xy_m": [
+      -0.5911542773246765,
+      -11.58340072631836
+    ],
+    "source_map": "map_robot1.pgm",
+    "source_sha256": "547bd4a6942628437cde510880f47d35eafd86520a02f7ef96e2a1173033ae68",
+    "crop_source_pixels": [
+      27,
+      228,
+      67,
+      268
+    ],
+    "note": "Cross marks recorded manually selected xy. Does not infer ground truth or shift point onto wall. Original map pixels enlarged with nearest-neighbor."
+  },
+  {
+    "file": "TN02_P01_robot2_can_canh.png",
+    "robot": "robot2",
+    "landmark": "P01",
+    "recorded_xy_m": [
+      -1.7123013734817505,
+      -4.1059441566467285
+    ],
+    "source_map": "map_robot2.pgm",
+    "source_sha256": "8d064a52078622b66b5919eb6f8b673b64ac187079a8ae6620ec505cd7884326",
+    "crop_source_pixels": [
+      2,
+      90,
+      42,
+      130
+    ],
+    "note": "Cross marks recorded manually selected xy. Does not infer ground truth or shift point onto wall. Original map pixels enlarged with nearest-neighbor."
+  },
+  {
+    "file": "TN02_P02_robot2_can_canh.png",
+    "robot": "robot2",
+    "landmark": "P02",
+    "recorded_xy_m": [
+      2.980271100997925,
+      -5.819512367248535
+    ],
+    "source_map": "map_robot2.pgm",
+    "source_sha256": "8d064a52078622b66b5919eb6f8b673b64ac187079a8ae6620ec505cd7884326",
+    "crop_source_pixels": [
+      96,
+      124,
+      136,
+      164
+    ],
+    "note": "Cross marks recorded manually selected xy. Does not infer ground truth or shift point onto wall. Original map pixels enlarged with nearest-neighbor."
+  },
+  {
+    "file": "TN02_P03_robot2_can_canh.png",
+    "robot": "robot2",
+    "landmark": "P03",
+    "recorded_xy_m": [
+      -0.2191350758075714,
+      -11.072052001953125
+    ],
+    "source_map": "map_robot2.pgm",
+    "source_sha256": "8d064a52078622b66b5919eb6f8b673b64ac187079a8ae6620ec505cd7884326",
+    "crop_source_pixels": [
+      32,
+      219,
+      72,
+      259
+    ],
+    "note": "Cross marks recorded manually selected xy. Does not infer ground truth or shift point onto wall. Original map pixels enlarged with nearest-neighbor."
+  }
+]

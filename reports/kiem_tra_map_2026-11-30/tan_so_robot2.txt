@@ -1,0 +1,25 @@
+WARNING: topic [/robot2/scan] does not appear to be published yet
+average rate: 8.046
+	min: 0.063s max: 0.202s std dev: 0.04656s window: 9
+average rate: 8.074
+	min: 0.063s max: 0.202s std dev: 0.03355s window: 18
+average rate: 8.018
+	min: 0.063s max: 0.202s std dev: 0.02813s window: 26
+average rate: 7.995
+	min: 0.063s max: 0.202s std dev: 0.02474s window: 34
+average rate: 7.993
+	min: 0.063s max: 0.202s std dev: 0.02248s window: 42
+average rate: 7.969
+	min: 0.063s max: 0.202s std dev: 0.02083s window: 50
+average rate: 7.953
+	min: 0.063s max: 0.202s std dev: 0.02056s window: 58
+average rate: 7.905
+	min: 0.063s max: 0.202s std dev: 0.01996s window: 66
+average rate: 7.926
+	min: 0.063s max: 0.202s std dev: 0.01994s window: 75
+average rate: 7.932
+	min: 0.063s max: 0.202s std dev: 0.01907s window: 83
+average rate: 7.933
+	min: 0.063s max: 0.202s std dev: 0.01828s window: 91
+average rate: 7.933
+	min: 0.063s max: 0.202s std dev: 0.01795s window: 99

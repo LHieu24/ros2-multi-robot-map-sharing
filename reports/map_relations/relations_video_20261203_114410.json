@@ -1,0 +1,655 @@
+{
+  "schema_version": 1,
+  "convention": "T_target_source",
+  "maps": {
+    "robot1": {
+      "yaml": "0ee83b2784d5a4215bff0ac5cea279449ea50df7a2da2aa1c3e78b3289dc3bc1",
+      "image": "3a40b82dcd2a70beab2ecad4c7c928aa62edfe2695ce30b4de89df9ffa671954"
+    },
+    "robot2": {
+      "yaml": "46bc71982477eb98c2868ecf22b8837691149e18e966a00bbf754ee109ed7518",
+      "image": "f81ca80868d90003927e5b707cfb54d0e2488eb55fb3a376a0c2620b9486ef8f"
+    },
+    "robot3": {
+      "yaml": "207dc0b3e29c2f04ae45f6610352a844004c589c59cddd799c1a9e1fc68963ca",
+      "image": "aefda85775db6666e6cc4c99fc2b2ce59352c34ccae02493b9f819b9de414b66"
+    }
+  },
+  "edges": [
+    {
+      "source": "robot2",
+      "target": "robot3",
+      "matrix": [
+        [
+          0.9920831520404398,
+          0.1255827195019504,
+          0.3207747306090667
+        ],
+        [
+          -0.1255827195019504,
+          0.9920831520404398,
+          -0.5822084853039335
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "status": "accepted",
+      "report": {
+        "loss": 0.056129780765954526,
+        "p90_m": 0.2964821243720632,
+        "mean_m": 0.12657394260786609,
+        "source_overlap": 0.8235294117647058,
+        "target_overlap": 0.755656108597285,
+        "inlier_rmse_m": 0.0734389662424776,
+        "optimizer_loss": 0.05612978076595451,
+        "converged_starts": 36,
+        "method": "bounded_multistart_rigid_nearest_neighbor",
+        "training_pairs": 8,
+        "validation_pairs": 5,
+        "validation": [
+          {
+            "loss": 0.0376742977304505,
+            "p90_m": 0.1951791617743713,
+            "mean_m": 0.09914037349525893,
+            "source_overlap": 0.8013245033112583,
+            "target_overlap": 0.8072289156626506,
+            "inlier_rmse_m": 0.07011933471357797
+          },
+          {
+            "loss": 0.03436287052860546,
+            "p90_m": 0.18363728366240983,
+            "mean_m": 0.09390224429041757,
+            "source_overlap": 0.8571428571428571,
+            "target_overlap": 0.8544303797468354,
+            "inlier_rmse_m": 0.0708176565961257
+          },
+          {
+            "loss": 0.048274209793405694,
+            "p90_m": 0.24824774617171447,
+            "mean_m": 0.11177576539582541,
+            "source_overlap": 0.8013245033112583,
+            "target_overlap": 0.7865853658536586,
+            "inlier_rmse_m": 0.07067673350458753
+          },
+          {
+            "loss": 0.03900537020757017,
+            "p90_m": 0.1996887629037558,
+            "mean_m": 0.10344013209721334,
+            "source_overlap": 0.8333333333333334,
+            "target_overlap": 0.8121212121212121,
+            "inlier_rmse_m": 0.07146939765242391
+          },
+          {
+            "loss": 0.03886450868382155,
+            "p90_m": 0.19909160620026656,
+            "mean_m": 0.10302221071918949,
+            "source_overlap": 0.8410596026490066,
+            "target_overlap": 0.8313253012048193,
+            "inlier_rmse_m": 0.07248212259181334
+          }
+        ],
+        "relative_base_matrix": [
+          [
+            0.3190162806593607,
+            -0.9477492351219641,
+            0.44398490971159615
+          ],
+          [
+            0.9477492351219641,
+            0.3190162806593607,
+            -1.0620761722554932
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "source_map_base": [
+          [
+            -0.12367537410348912,
+            0.9923227306881376,
+            -2.340699626787135
+          ],
+          [
+            -0.9923227306881376,
+            -0.12367537410348912,
+            -9.707321446579257
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "target_map_base": [
+          [
+            -0.9972050298799903,
+            0.07471364254303077,
+            -2.698370194812241
+          ],
+          [
+            -0.07471364254303077,
+            -0.9972050298799903,
+            -10.94466309047709
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "scan_stamps_ns": [
+          [
+            1796286245089466011,
+            1796286245042592112
+          ],
+          [
+            1796286245224374993,
+            1796286245177752065
+          ],
+          [
+            1796286245347395988,
+            1796286245300522241
+          ],
+          [
+            1796286245469975768,
+            1796286245423526118
+          ],
+          [
+            1796286245605304762,
+            1796286245546964658
+          ],
+          [
+            1796286245728280665,
+            1796286245668987247
+          ],
+          [
+            1796286245850759724,
+            1796286245791900755
+          ],
+          [
+            1796286245986055219,
+            1796286245914700004
+          ],
+          [
+            1796286246108889402,
+            1796286246037327199
+          ],
+          [
+            1796286246231521865,
+            1796286246160345391
+          ],
+          [
+            1796286246366732436,
+            1796286246283247973
+          ],
+          [
+            1796286246489186420,
+            1796286246405943778
+          ],
+          [
+            1796286246612109861,
+            1796286246528704065
+          ]
+        ],
+        "limits": "Assisted pair selection; stationary 2D scan matching. Geometric gates do not certify robot identity, map accuracy or localization ground truth. Stationary holdout scans are correlated repeated measurements.",
+        "encounter_id": "3d6195c1aeec48ea81ffc520a05465d0",
+        "recorded_unix_sec": 1796286286.1767476,
+        "operator_selected_pair": true,
+        "settings": {
+          "min_pairs": 12,
+          "min_duration_sec": 1.5,
+          "max_stamp_skew_sec": 0.15,
+          "max_scan_age_sec": 2.0,
+          "tf_wait_sec": 2.0,
+          "collection_timeout_sec": 40.0,
+          "pose_max_age_sec": 30.0,
+          "max_pose_xy_variance": 0.1,
+          "max_pose_yaw_variance": 0.1,
+          "max_stationary_translation_m": 0.04,
+          "max_stationary_yaw_rad": 0.04,
+          "max_localization_translation_m": 0.12,
+          "max_localization_yaw_rad": 0.08,
+          "max_separation_m": 4.0,
+          "angular_starts": 36,
+          "min_overlap": 0.6,
+          "inlier_distance_m": 0.15,
+          "max_inlier_rmse_m": 0.1,
+          "ambiguity_ratio": 0.08,
+          "cycle_translation_gate_m": 0.25,
+          "cycle_yaw_gate_rad": 0.12
+        }
+      }
+    },
+    {
+      "source": "robot1",
+      "target": "robot3",
+      "matrix": [
+        [
+          0.9392192698101021,
+          -0.3433178748876599,
+          -0.27961186231096535
+        ],
+        [
+          0.3433178748876599,
+          0.9392192698101021,
+          -0.06682591806553972
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "status": "accepted",
+      "report": {
+        "loss": 0.037571593073577665,
+        "p90_m": 0.2312101247447483,
+        "mean_m": 0.09151607931283795,
+        "source_overlap": 0.7649006622516556,
+        "target_overlap": 0.9369369369369369,
+        "inlier_rmse_m": 0.05051376750082428,
+        "optimizer_loss": 0.03757159307357767,
+        "converged_starts": 36,
+        "method": "bounded_multistart_rigid_nearest_neighbor",
+        "training_pairs": 9,
+        "validation_pairs": 5,
+        "validation": [
+          {
+            "loss": 0.043873379448989974,
+            "p90_m": 0.2570982901539996,
+            "mean_m": 0.09965082522694065,
+            "source_overlap": 0.7592592592592593,
+            "target_overlap": 0.9518072289156626,
+            "inlier_rmse_m": 0.04907954775266612
+          },
+          {
+            "loss": 0.0367353337952562,
+            "p90_m": 0.22982713192588697,
+            "mean_m": 0.09003819359266473,
+            "source_overlap": 0.7623318385650224,
+            "target_overlap": 0.9430379746835443,
+            "inlier_rmse_m": 0.04680614350745954
+          },
+          {
+            "loss": 0.0606939455076872,
+            "p90_m": 0.3501296826045699,
+            "mean_m": 0.11975498522782593,
+            "source_overlap": 0.7184466019417476,
+            "target_overlap": 0.8719512195121951,
+            "inlier_rmse_m": 0.04814745138448755
+          },
+          {
+            "loss": 0.033923370204878935,
+            "p90_m": 0.183332262845296,
+            "mean_m": 0.0877411874311679,
+            "source_overlap": 0.7880184331797235,
+            "target_overlap": 0.9757575757575757,
+            "inlier_rmse_m": 0.05316339394002519
+          },
+          {
+            "loss": 0.03492374364109983,
+            "p90_m": 0.21433000688589565,
+            "mean_m": 0.08835297165885392,
+            "source_overlap": 0.7807017543859649,
+            "target_overlap": 0.963855421686747,
+            "inlier_rmse_m": 0.05128575137016735
+          }
+        ],
+        "relative_base_matrix": [
+          [
+            0.5775079480695532,
+            -0.8163850622815769,
+            0.1716250085991395
+          ],
+          [
+            0.8163850622815769,
+            0.5775079480695532,
+            -0.8403872895386088
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "source_map_base": [
+          [
+            -0.7779124041420765,
+            0.6283727329236164,
+            -5.942704130172372
+          ],
+          [
+            -0.6283727329236164,
+            -0.7779124041420765,
+            -8.530899199229014
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "target_map_base": [
+          [
+            -0.9972050298799903,
+            0.07471364254303077,
+            -2.698370194812241
+          ],
+          [
+            -0.07471364254303077,
+            -0.9972050298799903,
+            -10.94466309047709
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "scan_stamps_ns": [
+          [
+            1796286244991597777,
+            1796286245042592112
+          ],
+          [
+            1796286245114693296,
+            1796286245177752065
+          ],
+          [
+            1796286245237573188,
+            1796286245300522241
+          ],
+          [
+            1796286245360376673,
+            1796286245423526118
+          ],
+          [
+            1796286245482852163,
+            1796286245546964658
+          ],
+          [
+            1796286245606095513,
+            1796286245668987247
+          ],
+          [
+            1796286245728992961,
+            1796286245791900755
+          ],
+          [
+            1796286245851978037,
+            1796286245914700004
+          ],
+          [
+            1796286245974477619,
+            1796286246037327199
+          ],
+          [
+            1796286246097039293,
+            1796286246160345391
+          ],
+          [
+            1796286246220215755,
+            1796286246283247973
+          ],
+          [
+            1796286246342988482,
+            1796286246405943778
+          ],
+          [
+            1796286246465793393,
+            1796286246528704065
+          ],
+          [
+            1796286246588641545,
+            1796286246663994147
+          ]
+        ],
+        "limits": "Assisted pair selection; stationary 2D scan matching. Geometric gates do not certify robot identity, map accuracy or localization ground truth. Stationary holdout scans are correlated repeated measurements.",
+        "encounter_id": "33419617fbc24d76acf9869d688ab82c",
+        "recorded_unix_sec": 1796286292.4194033,
+        "operator_selected_pair": true,
+        "settings": {
+          "min_pairs": 12,
+          "min_duration_sec": 1.5,
+          "max_stamp_skew_sec": 0.15,
+          "max_scan_age_sec": 2.0,
+          "tf_wait_sec": 2.0,
+          "collection_timeout_sec": 40.0,
+          "pose_max_age_sec": 30.0,
+          "max_pose_xy_variance": 0.1,
+          "max_pose_yaw_variance": 0.1,
+          "max_stationary_translation_m": 0.04,
+          "max_stationary_yaw_rad": 0.04,
+          "max_localization_translation_m": 0.12,
+          "max_localization_yaw_rad": 0.08,
+          "max_separation_m": 4.0,
+          "angular_starts": 36,
+          "min_overlap": 0.6,
+          "inlier_distance_m": 0.15,
+          "max_inlier_rmse_m": 0.1,
+          "ambiguity_ratio": 0.08,
+          "cycle_translation_gate_m": 0.25,
+          "cycle_yaw_gate_rad": 0.12
+        }
+      }
+    },
+    {
+      "source": "robot1",
+      "target": "robot2",
+      "matrix": [
+        [
+          0.8939867392786822,
+          -0.4480934165928675,
+          -0.5555937796142096
+        ],
+        [
+          0.4480934165928675,
+          0.8939867392786822,
+          0.4410783742458033
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "status": "accepted",
+      "report": {
+        "loss": 0.0669316679758064,
+        "p90_m": 0.41479528379191605,
+        "mean_m": 0.15140646395441137,
+        "source_overlap": 0.654485049833887,
+        "target_overlap": 0.905940594059406,
+        "inlier_rmse_m": 0.07788344513159835,
+        "optimizer_loss": 0.06693166797580641,
+        "converged_starts": 36,
+        "method": "bounded_multistart_rigid_nearest_neighbor",
+        "training_pairs": 9,
+        "validation_pairs": 5,
+        "validation": [
+          {
+            "loss": 0.05666527574635196,
+            "p90_m": 0.29495965210222364,
+            "mean_m": 0.1396854890279936,
+            "source_overlap": 0.6919642857142857,
+            "target_overlap": 0.9090909090909091,
+            "inlier_rmse_m": 0.0785403593264147
+          },
+          {
+            "loss": 0.06319657696878553,
+            "p90_m": 0.3726930973812977,
+            "mean_m": 0.1501841224302918,
+            "source_overlap": 0.6944444444444444,
+            "target_overlap": 0.8940397350993378,
+            "inlier_rmse_m": 0.08095520667160833
+          },
+          {
+            "loss": 0.06109565905275703,
+            "p90_m": 0.3434353813248031,
+            "mean_m": 0.14882452441804905,
+            "source_overlap": 0.672645739910314,
+            "target_overlap": 0.9054054054054054,
+            "inlier_rmse_m": 0.07832074554459519
+          },
+          {
+            "loss": 0.07701879539796225,
+            "p90_m": 0.44573378187934026,
+            "mean_m": 0.15949619117926156,
+            "source_overlap": 0.6504854368932039,
+            "target_overlap": 0.8243243243243243,
+            "inlier_rmse_m": 0.07384292718127858
+          },
+          {
+            "loss": 0.05936703813358859,
+            "p90_m": 0.33946013420150906,
+            "mean_m": 0.1425362152444642,
+            "source_overlap": 0.7004608294930875,
+            "target_overlap": 0.9139072847682119,
+            "inlier_rmse_m": 0.0791415267971112
+          }
+        ],
+        "relative_base_matrix": [
+          [
+            0.9547877237357382,
+            0.2972884165310309,
+            0.10637492518452123
+          ],
+          [
+            -0.2972884165310309,
+            0.9547877237357382,
+            0.3115712390394933
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "source_map_base": [
+          [
+            -0.7779120828172932,
+            0.6283731307168223,
+            -5.942704130172372
+          ],
+          [
+            -0.6283731307168223,
+            -0.7779120828172932,
+            -8.530899199229014
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "target_map_base": [
+          [
+            -0.12452916212094904,
+            0.992215948159197,
+            -2.3415518707118794
+          ],
+          [
+            -0.992215948159197,
+            -0.12452916212094904,
+            -9.70397237888665
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "scan_stamps_ns": [
+          [
+            1796286244623436706,
+            1796286244585789021
+          ],
+          [
+            1796286244746060564,
+            1796286244709588247
+          ],
+          [
+            1796286244868757958,
+            1796286244831439795
+          ],
+          [
+            1796286244991597777,
+            1796286244966675494
+          ],
+          [
+            1796286245114693296,
+            1796286245089466011
+          ],
+          [
+            1796286245237573188,
+            1796286245224374993
+          ],
+          [
+            1796286245360376673,
+            1796286245347395988
+          ],
+          [
+            1796286245482852163,
+            1796286245469975768
+          ],
+          [
+            1796286245606095513,
+            1796286245605304762
+          ],
+          [
+            1796286245728992961,
+            1796286245728280665
+          ],
+          [
+            1796286245851978037,
+            1796286245850759724
+          ],
+          [
+            1796286245974477619,
+            1796286245986055219
+          ],
+          [
+            1796286246097039293,
+            1796286246108889402
+          ],
+          [
+            1796286246220215755,
+            1796286246231521865
+          ]
+        ],
+        "limits": "Assisted pair selection; stationary 2D scan matching. Geometric gates do not certify robot identity, map accuracy or localization ground truth. Stationary holdout scans are correlated repeated measurements.",
+        "encounter_id": "6d85a2814c7340c8af238c05150a0540",
+        "recorded_unix_sec": 1796286294.1094694,
+        "operator_selected_pair": true,
+        "settings": {
+          "min_pairs": 12,
+          "min_duration_sec": 1.5,
+          "max_stamp_skew_sec": 0.15,
+          "max_scan_age_sec": 2.0,
+          "tf_wait_sec": 2.0,
+          "collection_timeout_sec": 40.0,
+          "pose_max_age_sec": 30.0,
+          "max_pose_xy_variance": 0.1,
+          "max_pose_yaw_variance": 0.1,
+          "max_stationary_translation_m": 0.04,
+          "max_stationary_yaw_rad": 0.04,
+          "max_localization_translation_m": 0.12,
+          "max_localization_yaw_rad": 0.08,
+          "max_separation_m": 4.0,
+          "angular_starts": 36,
+          "min_overlap": 0.6,
+          "inlier_distance_m": 0.15,
+          "max_inlier_rmse_m": 0.1,
+          "ambiguity_ratio": 0.08,
+          "cycle_translation_gate_m": 0.25,
+          "cycle_yaw_gate_rad": 0.12
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+﻿mode,goal_id,terminal_status,elapsed_to_terminal_s,odom_length_m,start_map_xy,goal_map_xy
+OFF,af0769bf13a91ed665a659ed10981ba7,ABORTED,39.380737904,7.527390185526225,"[1.78, -9.22]","[0.36, -1.72]"
+OFF,9af8bde4cc269ed01b4db2386f5b6dc5,SUCCEEDED,47.150607314,7.029308773491068,"[0.52, -1.88]","[1.63, -8.81]"
+ON,e6c8d9199c2460df695bb727f42b9161,SUCCEEDED,39.360810243,6.522834159827561,"[1.83, -8.79]","[0.49, -2.49]"

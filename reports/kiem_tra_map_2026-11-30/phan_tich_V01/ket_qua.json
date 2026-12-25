@@ -1,0 +1,438 @@
+{
+  "bag": "/home/lh24/Do_An/reports/kiem_tra_map_2026-11-30/bag_vat_can_V01",
+  "topics_counts": {
+    "/shared_obstacles": 180,
+    "/robot2/shared_obstacles": 180,
+    "/robot1/free_region": 177,
+    "/robot1/occupied_region": 177,
+    "/shared_input/robot1/free_region": 177,
+    "/shared_input/robot1/occupied_region": 177
+  },
+  "changes": {
+    "/shared_obstacles": [
+      {
+        "receipt_ns": 1796016492860382632,
+        "stamp_ns": 1796016490794098718,
+        "receipt_elapsed_s": 0.000101084,
+        "count": 0
+      },
+      {
+        "receipt_ns": 1796016610794312909,
+        "stamp_ns": 1796016610794046887,
+        "receipt_elapsed_s": 117.934031361,
+        "count": 11
+      },
+      {
+        "receipt_ns": 1796016950794345634,
+        "stamp_ns": 1796016950794086800,
+        "receipt_elapsed_s": 457.934064086,
+        "count": 8
+      },
+      {
+        "receipt_ns": 1796017005794336028,
+        "stamp_ns": 1796017005794078715,
+        "receipt_elapsed_s": 512.93405448,
+        "count": 6
+      },
+      {
+        "receipt_ns": 1796017030794615645,
+        "stamp_ns": 1796017030794248073,
+        "receipt_elapsed_s": 537.934334097,
+        "count": 5
+      },
+      {
+        "receipt_ns": 1796017105794621805,
+        "stamp_ns": 1796017105794281318,
+        "receipt_elapsed_s": 612.934340257,
+        "count": 2
+      },
+      {
+        "receipt_ns": 1796017280794198568,
+        "stamp_ns": 1796017280794017545,
+        "receipt_elapsed_s": 787.93391702,
+        "count": 0
+      }
+    ],
+    "/robot2/shared_obstacles": [
+      {
+        "receipt_ns": 1796016492860281548,
+        "stamp_ns": 1796016490794098718,
+        "receipt_elapsed_s": 0.0,
+        "count": 0
+      },
+      {
+        "receipt_ns": 1796016610800278694,
+        "stamp_ns": 1796016610794046887,
+        "receipt_elapsed_s": 117.939997146,
+        "count": 24
+      },
+      {
+        "receipt_ns": 1796016950895584760,
+        "stamp_ns": 1796016950794086800,
+        "receipt_elapsed_s": 458.035303212,
+        "count": 18
+      },
+      {
+        "receipt_ns": 1796017005799792807,
+        "stamp_ns": 1796017005794078715,
+        "receipt_elapsed_s": 512.939511259,
+        "count": 14
+      },
+      {
+        "receipt_ns": 1796017030803415984,
+        "stamp_ns": 1796017030794248073,
+        "receipt_elapsed_s": 537.943134436,
+        "count": 12
+      },
+      {
+        "receipt_ns": 1796017105801099192,
+        "stamp_ns": 1796017105794281318,
+        "receipt_elapsed_s": 612.940817644,
+        "count": 6
+      },
+      {
+        "receipt_ns": 1796017280797897884,
+        "stamp_ns": 1796017280794017545,
+        "receipt_elapsed_s": 787.937616336,
+        "count": 0
+      }
+    ],
+    "/robot1/free_region": {
+      "messages": 177,
+      "last_count": 7387
+    },
+    "/robot1/occupied_region": [
+      {
+        "receipt_ns": 1796016492860450990,
+        "stamp_ns": 1796016492407954961,
+        "receipt_elapsed_s": 0.000169442,
+        "count": 0
+      },
+      {
+        "receipt_ns": 1796016609512060478,
+        "stamp_ns": 1796016609352709762,
+        "receipt_elapsed_s": 116.65177893,
+        "count": 11
+      },
+      {
+        "receipt_ns": 1796016665499846525,
+        "stamp_ns": 1796016665310565550,
+        "receipt_elapsed_s": 172.639564977,
+        "count": 10
+      },
+      {
+        "receipt_ns": 1796016670548328938,
+        "stamp_ns": 1796016670407933106,
+        "receipt_elapsed_s": 177.68804739,
+        "count": 11
+      },
+      {
+        "receipt_ns": 1796016843499520038,
+        "stamp_ns": 1796016843315999895,
+        "receipt_elapsed_s": 350.63923849,
+        "count": 10
+      },
+      {
+        "receipt_ns": 1796016848559042538,
+        "stamp_ns": 1796016848425391580,
+        "receipt_elapsed_s": 355.69876099,
+        "count": 11
+      },
+      {
+        "receipt_ns": 1796016940054002220,
+        "stamp_ns": 1796016939853651422,
+        "receipt_elapsed_s": 447.193720672,
+        "count": 0
+      }
+    ],
+    "/shared_input/robot1/free_region": {
+      "messages": 177,
+      "last_count": 7387
+    },
+    "/shared_input/robot1/occupied_region": [
+      {
+        "receipt_ns": 1796016493404695271,
+        "stamp_ns": 1796016492407954961,
+        "receipt_elapsed_s": 0.544413723,
+        "count": 0
+      },
+      {
+        "receipt_ns": 1796016610178309577,
+        "stamp_ns": 1796016609352709762,
+        "receipt_elapsed_s": 117.318028029,
+        "count": 11
+      },
+      {
+        "receipt_ns": 1796016666174455118,
+        "stamp_ns": 1796016665310565550,
+        "receipt_elapsed_s": 173.31417357,
+        "count": 10
+      },
+      {
+        "receipt_ns": 1796016671260577814,
+        "stamp_ns": 1796016670407933106,
+        "receipt_elapsed_s": 178.400296266,
+        "count": 11
+      },
+      {
+        "receipt_ns": 1796016844155917959,
+        "stamp_ns": 1796016843315999895,
+        "receipt_elapsed_s": 351.295636411,
+        "count": 10
+      },
+      {
+        "receipt_ns": 1796016849129865197,
+        "stamp_ns": 1796016848425391580,
+        "receipt_elapsed_s": 356.269583649,
+        "count": 11
+      },
+      {
+        "receipt_ns": 1796016940698406021,
+        "stamp_ns": 1796016939853651422,
+        "receipt_elapsed_s": 447.838124473,
+        "count": 0
+      }
+    ]
+  },
+  "last_nonempty_source": {
+    "topic": "/robot1/occupied_region",
+    "receipt_ns": 1796016934856800829,
+    "stamp_ns": 1796016934744235497,
+    "frame": "map",
+    "count": 11,
+    "cell_54_206": 1,
+    "cell_55_206": 1,
+    "receipt_elapsed_s": 441.996519281
+  },
+  "first_source_empty_after_last_nonempty": {
+    "topic": "/robot1/occupied_region",
+    "receipt_ns": 1796016940054002220,
+    "stamp_ns": 1796016939853651422,
+    "frame": "map",
+    "count": 0,
+    "cell_54_206": 0,
+    "cell_55_206": 0,
+    "receipt_elapsed_s": 447.193720672
+  },
+  "first_receiver_empty_after_source_empty": {
+    "topic": "/robot2/shared_obstacles",
+    "receipt_ns": 1796017280797897884,
+    "stamp_ns": 1796017280794017545,
+    "frame": "map",
+    "count": 0,
+    "receipt_elapsed_s": 787.937616336
+  },
+  "source_empty_to_receiver_empty_s": 340.743895664,
+  "last_two_reference_cells_free_hits": {
+    "cell_54_206": [
+      {
+        "receipt_ns": 1796017026360593713,
+        "stamp_ns": 1796017026148181196,
+        "receipt_elapsed_s": 533.500312165
+      },
+      {
+        "receipt_ns": 1796017072278176503,
+        "stamp_ns": 1796017072070799882,
+        "receipt_elapsed_s": 579.417894955
+      },
+      {
+        "receipt_ns": 1796017274981688330,
+        "stamp_ns": 1796017274775789587,
+        "receipt_elapsed_s": 782.121406782
+      },
+      {
+        "receipt_ns": 1796017280047334350,
+        "stamp_ns": 1796017279872887220,
+        "receipt_elapsed_s": 787.187052802
+      },
+      {
+        "receipt_ns": 1796017285076632813,
+        "stamp_ns": 1796017284847285925,
+        "receipt_elapsed_s": 792.216351265
+      },
+      {
+        "receipt_ns": 1796017290109104708,
+        "stamp_ns": 1796017289944572964,
+        "receipt_elapsed_s": 797.24882316
+      },
+      {
+        "receipt_ns": 1796017295270322749,
+        "stamp_ns": 1796017295041155065,
+        "receipt_elapsed_s": 802.410041201
+      },
+      {
+        "receipt_ns": 1796017300360288763,
+        "stamp_ns": 1796017300138450344,
+        "receipt_elapsed_s": 807.500007215
+      },
+      {
+        "receipt_ns": 1796017305403211005,
+        "stamp_ns": 1796017305223240852,
+        "receipt_elapsed_s": 812.542929457
+      },
+      {
+        "receipt_ns": 1796017310520111459,
+        "stamp_ns": 1796017310320586686,
+        "receipt_elapsed_s": 817.659829911
+      },
+      {
+        "receipt_ns": 1796017315566502661,
+        "stamp_ns": 1796017315294669098,
+        "receipt_elapsed_s": 822.706221113
+      },
+      {
+        "receipt_ns": 1796017320699892785,
+        "stamp_ns": 1796017320528054641,
+        "receipt_elapsed_s": 827.839611237
+      },
+      {
+        "receipt_ns": 1796017325809015648,
+        "stamp_ns": 1796017325624222284,
+        "receipt_elapsed_s": 832.9487341
+      },
+      {
+        "receipt_ns": 1796017330864468230,
+        "stamp_ns": 1796017330598065829,
+        "receipt_elapsed_s": 838.004186682
+      },
+      {
+        "receipt_ns": 1796017335898688882,
+        "stamp_ns": 1796017335695526569,
+        "receipt_elapsed_s": 843.038407334
+      },
+      {
+        "receipt_ns": 1796017341019232713,
+        "stamp_ns": 1796017340804611572,
+        "receipt_elapsed_s": 848.158951165
+      },
+      {
+        "receipt_ns": 1796017346040912538,
+        "stamp_ns": 1796017345901775889,
+        "receipt_elapsed_s": 853.18063099
+      },
+      {
+        "receipt_ns": 1796017351207735608,
+        "stamp_ns": 1796017350999388331,
+        "receipt_elapsed_s": 858.34745406
+      },
+      {
+        "receipt_ns": 1796017356303692973,
+        "stamp_ns": 1796017356108387076,
+        "receipt_elapsed_s": 863.443411425
+      },
+      {
+        "receipt_ns": 1796017361398341471,
+        "stamp_ns": 1796017361206423236,
+        "receipt_elapsed_s": 868.538059923
+      },
+      {
+        "receipt_ns": 1796017366498678562,
+        "stamp_ns": 1796017366302506528,
+        "receipt_elapsed_s": 873.638397014
+      },
+      {
+        "receipt_ns": 1796017371607395759,
+        "stamp_ns": 1796017371411770344,
+        "receipt_elapsed_s": 878.747114211
+      },
+      {
+        "receipt_ns": 1796017376738119398,
+        "stamp_ns": 1796017376509198214,
+        "receipt_elapsed_s": 883.87783785
+      },
+      {
+        "receipt_ns": 1796017381816092615,
+        "stamp_ns": 1796017381618289476,
+        "receipt_elapsed_s": 888.955811067
+      },
+      {
+        "receipt_ns": 1796017386845550326,
+        "stamp_ns": 1796017386592783143,
+        "receipt_elapsed_s": 893.985268778
+      }
+    ],
+    "cell_55_206": [
+      {
+        "receipt_ns": 1796016965413902946,
+        "stamp_ns": 1796016965216414771,
+        "receipt_elapsed_s": 472.553621398
+      },
+      {
+        "receipt_ns": 1796017026360593713,
+        "stamp_ns": 1796017026148181196,
+        "receipt_elapsed_s": 533.500312165
+      },
+      {
+        "receipt_ns": 1796017072278176503,
+        "stamp_ns": 1796017072070799882,
+        "receipt_elapsed_s": 579.417894955
+      },
+      {
+        "receipt_ns": 1796017274981688330,
+        "stamp_ns": 1796017274775789587,
+        "receipt_elapsed_s": 782.121406782
+      },
+      {
+        "receipt_ns": 1796017280047334350,
+        "stamp_ns": 1796017279872887220,
+        "receipt_elapsed_s": 787.187052802
+      },
+      {
+        "receipt_ns": 1796017285076632813,
+        "stamp_ns": 1796017284847285925,
+        "receipt_elapsed_s": 792.216351265
+      },
+      {
+        "receipt_ns": 1796017290109104708,
+        "stamp_ns": 1796017289944572964,
+        "receipt_elapsed_s": 797.24882316
+      },
+      {
+        "receipt_ns": 1796017295270322749,
+        "stamp_ns": 1796017295041155065,
+        "receipt_elapsed_s": 802.410041201
+      },
+      {
+        "receipt_ns": 1796017300360288763,
+        "stamp_ns": 1796017300138450344,
+        "receipt_elapsed_s": 807.500007215
+      },
+      {
+        "receipt_ns": 1796017305403211005,
+        "stamp_ns": 1796017305223240852,
+        "receipt_elapsed_s": 812.542929457
+      },
+      {
+        "receipt_ns": 1796017310520111459,
+        "stamp_ns": 1796017310320586686,
+        "receipt_elapsed_s": 817.659829911
+      },
+      {
+        "receipt_ns": 1796017315566502661,
+        "stamp_ns": 1796017315294669098,
+        "receipt_elapsed_s": 822.706221113
+      },
+      {
+        "receipt_ns": 1796017320699892785,
+        "stamp_ns": 1796017320528054641,
+        "receipt_elapsed_s": 827.839611237
+      },
+      {
+        "receipt_ns": 1796017325809015648,
+        "stamp_ns": 1796017325624222284,
+        "receipt_elapsed_s": 832.9487341
+      },
+      {
+        "receipt_ns": 1796017330864468230,
+        "stamp_ns": 1796017330598065829,
+        "receipt_elapsed_s": 838.004186682
+      }
+    ]
+  },
+  "limitations": [
+    "This interval starts at first recorded empty source OCC message after the last nonempty one, not at physical removal and not necessarily the first valid FREE confirmation.",
+    "Shared aggregates all robots; bag includes source evidence only for robot1, so deletion cannot be uniquely attributed to one source.",
+    "Snapshot pose counts are cells, not number of physical objects. No external position accuracy or navigation outcome is measured.",
+    "No ROS nodes, goals or playback were used."
+  ]
+}

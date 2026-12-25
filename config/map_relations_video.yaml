@@ -1,0 +1,31 @@
+project_root: ..
+registry: reports/map_relations/relations_video_20261208.json
+robots:
+  robot1:
+    map_yaml: maps/map_robot1.yaml
+  robot2:
+    map_yaml: maps/map_robot2.yaml
+  robot3:
+    map_yaml: maps/map_robot3.yaml
+matching:
+  min_pairs: 12
+  min_duration_sec: 1.5
+  max_stamp_skew_sec: 0.15
+  max_scan_age_sec: 2.0
+  tf_wait_sec: 2.0
+  collection_timeout_sec: 40.0
+  pose_max_age_sec: 30.0
+  max_pose_xy_variance: 0.1
+  max_pose_yaw_variance: 0.1
+  max_stationary_translation_m: 0.04
+  max_stationary_yaw_rad: 0.04
+  max_localization_translation_m: 0.12
+  max_localization_yaw_rad: 0.08
+  max_separation_m: 4.0
+  angular_starts: 36
+  min_overlap: 0.6
+  inlier_distance_m: 0.15
+  max_inlier_rmse_m: 0.09
+  ambiguity_ratio: 0.08
+  cycle_translation_gate_m: 0.25
+  cycle_yaw_gate_rad: 0.12

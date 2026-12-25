@@ -1,0 +1,7 @@
+<library path="minimal_shared_obstacle_layer">
+  <class name="minimal_shared_obstacle_layer::SharedObstacleLayer"
+         type="minimal_shared_obstacle_layer::SharedObstacleLayer"
+         base_class_type="nav2_costmap_2d::Layer">
+    <description>Full-snapshot marking layer; removes its own stale marks before inflation.</description>
+  </class>
+</library>

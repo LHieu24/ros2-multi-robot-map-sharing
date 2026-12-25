@@ -1,0 +1,3 @@
+topic,receipt_ns,goal_id,goal_stamp_ns,status
+/robot2/navigate_to_pose/_action/status,1796019581571776031,e6c8d9199c2460df695bb727f42b9161,1796019581571539216,2
+/robot2/navigate_to_pose/_action/status,1796019620932586274,e6c8d9199c2460df695bb727f42b9161,1796019581571539216,4

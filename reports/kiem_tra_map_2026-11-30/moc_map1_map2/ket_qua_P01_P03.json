@@ -1,0 +1,198 @@
+{
+  "direction": "robot1 -> robot2",
+  "landmarks": [
+    {
+      "landmark": "P01",
+      "source_xy_m": [
+        -1.9376498460769653,
+        -4.269284248352051
+      ],
+      "target_clicked_xy_m": [
+        -1.7123013734817505,
+        -4.1059441566467285
+      ],
+      "target_transformed_xy_m": [
+        -1.8223034440744796,
+        -4.32172675841644
+      ],
+      "delta_xy_m": [
+        -0.11000207059272915,
+        -0.2157826017697113
+      ],
+      "discrepancy_m": 0.24220360600369598,
+      "raw_points": [
+        {
+          "header": {
+            "stamp": {
+              "sec": 1796029120,
+              "nanosec": 792102687
+            },
+            "frame_id": "map"
+          },
+          "point": {
+            "x": -1.9376498460769653,
+            "y": -4.269284248352051,
+            "z": -0.005279541015625
+          }
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 1796029139,
+              "nanosec": 280551682
+            },
+            "frame_id": "map"
+          },
+          "point": {
+            "x": -1.7123013734817505,
+            "y": -4.1059441566467285,
+            "z": -0.005340576171875
+          }
+        }
+      ]
+    },
+    {
+      "landmark": "P02",
+      "source_xy_m": [
+        2.9065420627593994,
+        -6.208084583282471
+      ],
+      "target_clicked_xy_m": [
+        2.980271100997925,
+        -5.819512367248535
+      ],
+      "target_transformed_xy_m": [
+        3.0799307992979137,
+        -6.108691058974544
+      ],
+      "delta_xy_m": [
+        0.09965969829998889,
+        -0.28917869172600863
+      ],
+      "discrepancy_m": 0.30586985993002114,
+      "raw_points": [
+        {
+          "header": {
+            "stamp": {
+              "sec": 1796029355,
+              "nanosec": 275545439
+            },
+            "frame_id": "map"
+          },
+          "point": {
+            "x": 2.9065420627593994,
+            "y": -6.208084583282471,
+            "z": -0.001434326171875
+          }
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 1796029376,
+              "nanosec": 487242087
+            },
+            "frame_id": "map"
+          },
+          "point": {
+            "x": 2.980271100997925,
+            "y": -5.819512367248535,
+            "z": -0.001434326171875
+          }
+        }
+      ]
+    },
+    {
+      "landmark": "P03",
+      "source_xy_m": [
+        -0.5911542773246765,
+        -11.58340072631836
+      ],
+      "target_clicked_xy_m": [
+        -0.2191350758075714,
+        -11.072052001953125
+      ],
+      "target_transformed_xy_m": [
+        -0.24862865281794844,
+        -11.590350962575815
+      ],
+      "delta_xy_m": [
+        -0.029493577010377026,
+        -0.5182989606226904
+      ],
+      "discrepancy_m": 0.5191374419818207,
+      "raw_points": [
+        {
+          "header": {
+            "stamp": {
+              "sec": 1796029491,
+              "nanosec": 649957007
+            },
+            "frame_id": "map"
+          },
+          "point": {
+            "x": -0.5911542773246765,
+            "y": -11.58340072631836,
+            "z": 0.002471923828125
+          }
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 1796029583,
+              "nanosec": 777002944
+            },
+            "frame_id": "map"
+          },
+          "point": {
+            "x": -0.2191350758075714,
+            "y": -11.072052001953125,
+            "z": 0.002471923828125
+          }
+        }
+      ]
+    }
+  ],
+  "n": 3,
+  "mean_m": 0.3557369693051793,
+  "median_m": 0.30586985993002114,
+  "rmse_m": 0.37493227905949117,
+  "min_m": 0.24220360600369598,
+  "max_m": 0.5191374419818207,
+  "matrix": {
+    "source": "robot1",
+    "target": "robot2",
+    "path": [
+      "robot1",
+      "robot2"
+    ],
+    "convention": "T_target_source",
+    "matrix": [
+      [
+        0.999514729915025,
+        -0.031149714009840068,
+        -0.018580864865853197
+      ],
+      [
+        0.031149714009840068,
+        0.999514729915025,
+        0.0058429725621399475
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "source_map_version": {
+      "yaml": "3311867f607345ce6ee738a8edd98129adc61b2cd51f27db9487d95fe8216333",
+      "image": "547bd4a6942628437cde510880f47d35eafd86520a02f7ef96e2a1173033ae68"
+    },
+    "target_map_version": {
+      "yaml": "54bca9d5d5dc50b4d71a8eac269bf066036c740b79a156a99ac0e940dd7ae378",
+      "image": "8d064a52078622b66b5919eb6f8b673b64ac187079a8ae6620ec505cd7884326"
+    }
+  },
+  "interpretation": "Manual landmark map-to-map coordinate discrepancies, including unquantified point selection uncertainty. Three landmarks within one relation instance, not three independent calibration trials. No absolute physical accuracy claim.",
+  "used_coordinates": "x/y only; z retained in raw files and not used in planar metric.",
+  "main_pdf_modified": false
+}

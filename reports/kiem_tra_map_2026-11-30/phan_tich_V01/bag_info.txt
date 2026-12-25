@@ -1,0 +1,28 @@
+
+Files:             bag_vat_can_V01_0.mcap
+Bag size:          292.1 MiB
+Storage id:        mcap
+ROS Distro:        jazzy
+Duration:          896.301645870s
+Start:             Nov 30 2026 12:28:12.843217030 (1796016492.843217030)
+End:               Nov 30 2026 12:43:09.144862900 (1796017389.144862900)
+Messages:          98242
+Topic information: Topic: /robot1/amcl_pose | Type: geometry_msgs/msg/PoseWithCovarianceStamped | Count: 130 | Serialization Format: cdr
+                   Topic: /robot1/free_region | Type: geometry_msgs/msg/PoseArray | Count: 177 | Serialization Format: cdr
+                   Topic: /robot1/occupied_region | Type: geometry_msgs/msg/PoseArray | Count: 177 | Serialization Format: cdr
+                   Topic: /robot1/scan | Type: sensor_msgs/msg/LaserScan | Count: 7032 | Serialization Format: cdr
+                   Topic: /robot1/scan_filter | Type: sensor_msgs/msg/LaserScan | Count: 7031 | Serialization Format: cdr
+                   Topic: /robot1/scan_filter_clear | Type: sensor_msgs/msg/LaserScan | Count: 7031 | Serialization Format: cdr
+                   Topic: /robot1/tf | Type: tf2_msgs/msg/TFMessage | Count: 33927 | Serialization Format: cdr
+                   Topic: /robot1/tf_static | Type: tf2_msgs/msg/TFMessage | Count: 2 | Serialization Format: cdr
+                   Topic: /robot2/amcl_pose | Type: geometry_msgs/msg/PoseWithCovarianceStamped | Count: 31 | Serialization Format: cdr
+                   Topic: /robot2/scan | Type: sensor_msgs/msg/LaserScan | Count: 7104 | Serialization Format: cdr
+                   Topic: /robot2/shared_obstacles | Type: geometry_msgs/msg/PoseArray | Count: 180 | Serialization Format: cdr
+                   Topic: /robot2/tf | Type: tf2_msgs/msg/TFMessage | Count: 33986 | Serialization Format: cdr
+                   Topic: /robot2/tf_static | Type: tf2_msgs/msg/TFMessage | Count: 2 | Serialization Format: cdr
+                   Topic: /shared_input/robot1/free_region | Type: geometry_msgs/msg/PoseArray | Count: 177 | Serialization Format: cdr
+                   Topic: /shared_input/robot1/occupied_region | Type: geometry_msgs/msg/PoseArray | Count: 177 | Serialization Format: cdr
+                   Topic: /shared_map_bridge/status | Type: std_msgs/msg/String | Count: 898 | Serialization Format: cdr
+                   Topic: /shared_obstacles | Type: geometry_msgs/msg/PoseArray | Count: 180 | Serialization Format: cdr
+Service:           0
+Service information: 

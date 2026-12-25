@@ -1,0 +1,10 @@
+KIỂM TRA V01 — 30/11/2026
+Bag đã đóng, có metadata và MCAP; thời lượng 896.302 s, 98242 bản tin. Đủ 17 topic được yêu cầu, bao gồm scan, filtered/clear scan, TF, AMCL, OCC/FREE nguồn, OCC/FREE sau bridge, hai snapshot và bridge status.
+Nguồn robot1 và sau bridge: mỗi topic OCC/FREE có 177 bản tin. Snapshot tham chiếu và snapshot robot2 mỗi loại có 180 bản tin.
+Chuỗi số ô snapshot tham chiếu: 0 -> 11 -> 8 -> 6 -> 5 -> 2 -> 0.
+Chuỗi số ô snapshot robot2: 0 -> 24 -> 18 -> 14 -> 12 -> 6 -> 0. Số ô khác do chuyển diện tích ô và raster hóa giữa hai map, không phải số vật khác nhau.
+Ảnh sau xóa vẫn bật các lớp hiển thị, không thấy cụm hộp; dữ liệu snapshot cuối xác nhận rỗng. Hai ảnh đã lưu trong thư mục V01 cho HT-07.
+Khoảng thời gian từ bản tin OCC nguồn rỗng đầu tiên sau bản tin OCC có điểm cuối cùng đến snapshot robot2 rỗng đầu tiên là 340.744 s, theo thời gian nhận tại cùng recorder. Đây là mốc chẩn đoán, KHÔNG phải độ trễ kể từ thao tác nhấc hộp hay độ trễ mạng. Không có mốc nhấc hộp thực tế đủ căn cứ để tính chỉ số đó.
+Bản sao bag khi còn sót 2 ô cho thấy 12 lần FREE nguồn cuối chưa chứa đúng hai ô đó. Bag hoàn chỉnh cho thấy sau đó có FREE đi qua hai ô, nhưng chưa quy nguồn xóa duy nhất vì bag không chứa bằng chứng của robot2/robot3.
+Lần thử có cập nhật thêm và xóa cuối cùng, đồng thời có vấn đề chờ đủ bằng chứng FREE từng ô. Không kết luận cơ chế xóa nhanh, ổn định hoặc đã sửa lỗi. Cần đo/thử tiếp trước kết luận định lượng tổng quát.
+Giữ nguyên bag và ca xóa chậm; không replay trên domain robot đang vận hành. Phân tích này chỉ đọc tệp, không tạo ROS node, không gửi goal hoặc sửa runtime.

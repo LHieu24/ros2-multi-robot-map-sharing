@@ -1,0 +1,12 @@
+KẾT QUẢ D01 — 30/11/2026
+
+OFF — ABORTED: 39.381 s tới trạng thái cuối; quãng đường odom 7.527 m. Điểm đầu theo log (làm tròn): [1.78, -9.22]; goal [0.36, -1.72]. UUID af0769bf13a91ed665a659ed10981ba7.
+OFF — SUCCEEDED: 47.151 s tới trạng thái cuối; quãng đường odom 7.029 m. Điểm đầu theo log (làm tròn): [0.52, -1.88]; goal [1.63, -8.81]. UUID 9af8bde4cc269ed01b4db2386f5b6dc5.
+ON — SUCCEEDED: 39.361 s tới trạng thái cuối; quãng đường odom 6.523 m. Điểm đầu theo log (làm tròn): [1.83, -8.79]; goal [0.49, -2.49]. UUID e6c8d9199c2460df695bb727f42b9161.
+
+OFF gồm goal đi và goal quay về. Log ghi Received goal preemption request khi gửi quay về; goal đi kết thúc ABORTED. Không gọi thời gian tới ABORTED là thời gian hoàn thành và không gộp hai goal thành một lượt.
+ON: một goal được ghi nhận EXECUTING rồi SUCCEEDED. Khoảng thời gian dùng receipt_ns trạng thái action cùng UUID; quãng đường tổng các mẫu odom trong cùng khoảng. Không có chuẩn vị trí ngoài thực địa và không tự loại bước nhảy; kiểm tra max_step/max_gap tại JSON.
+Điểm đầu và đích hai lượt khác nhau, vì vậy không tính phần trăm cải thiện hay kết luận ON nhanh/ngắn hơn OFF. Hai lượt vẫn là dữ liệu minh họa vận hành, cần giữ cả ca preemption.
+Ảnh TN-04 đầu lượt OFF/ON đã lưu trong thư mục ảnh phiên. Các ảnh không tự chứng minh đường vẽ là global plan nếu topic bị khuất, hoặc shared là nguồn duy nhất giúp tránh vật.
+Muốn đối chứng cần lượt mới dùng cùng điểm đầu/hướng, cùng goal/hướng, hộp và cấu hình; giữ một goal tới SUCCEEDED trước khi gửi goal quay về và đóng bag trước quay về.
+Phân tích chỉ đọc CSV xuất từ bag, không chạy ROS node, không phát lại bag, không gửi goal hoặc sửa runtime.

@@ -1,0 +1,9 @@
+Lifecycle manager source: ros-navigation/navigation2, tag 1.3.12 (Apache-2.0).
+https://github.com/ros-navigation/navigation2/blob/1.3.12/nav2_lifecycle_manager/src/lifecycle_manager.cpp
+Upstream source SHA256: 7d56021ac5c47315eda2a5a1003ecbcbb63355364696835d4300084de8b00f81
+The installed 1.3.12 lifecycle_manager.hpp matches the upstream header byte for byte.
+
+Local changes: configurable lifecycle_service_timeout_sec and bounded retries of
+GetState after one successful ChangeState. Failed transitions and unexpected
+states still fail startup. Bond monitoring and waypoint support are retained.
+The executable belongs to multi_robot_nav2_minimal; /opt/ros is unchanged.

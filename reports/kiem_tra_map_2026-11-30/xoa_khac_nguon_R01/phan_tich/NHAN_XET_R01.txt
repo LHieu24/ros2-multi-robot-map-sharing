@@ -1,0 +1,13 @@
+R01 — KIỂM TRA XÓA KHÁC NGUỒN, 30/11/2026
+Phân tích ngoại tuyến bag đã đóng; không phát lại và không tạo ROS node.
+Mốc thời gian tương đối theo bản tin PoseArray đầu tiên trong bag.
+Robot1: 100 cặp OCC/FREE; bản tin cuối tại khoảng 512.7 s, qua bridge cuối 513.2 s.
+Robot2: 10 cặp OCC/FREE từ khoảng 554.9 s; tất cả OCC rỗng, FREE không rỗng.
+Không có bản tin quan sát robot3 trong bag.
+Shared tham chiếu: 13 ô -> 5 ô tại 571.805 s -> 0 tại 576.805 s.
+Shared robot2: 28 ô -> 12 ô -> 0 tại 576.811 s. Số ô khác nhau do raster hóa giữa map.
+Cả 13 tâm ô shared tham chiếu đều xuất hiện trong FREE robot2 sau bridge ít nhất hai bản tin trước khi shared rỗng; robot1 đã ngừng gửi trước giai đoạn này.
+Shared robot2 tiếp tục rỗng đến cuối bag tại 601.809 s, khoảng 25 giây sau xóa.
+Kết quả hỗ trợ trường hợp robot1 thêm vật cản, quan sát FREE mới từ robot2 làm shared xóa vật cản đó. Con người nhấc hộp, robot2 quan sát vùng trống.
+Khoảng 21.1 giây từ FREE robot2 đầu tiên tại nguồn đến snapshot robot2 rỗng không phải độ trễ mạng hoặc thời gian tính từ lúc nhấc hộp; FREE đầu tiên chưa phủ đủ các ô cần xóa.
+Một lượt thử, không suy ra độ tin cậy thống kê hay độ chính xác ngoài thực tế. Chưa chỉnh main.pdf.

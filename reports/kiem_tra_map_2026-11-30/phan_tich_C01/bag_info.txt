@@ -1,0 +1,23 @@
+
+Files:             bag_costmap_C01_0.mcap
+Bag size:          58.7 MiB
+Storage id:        mcap
+ROS Distro:        jazzy
+Duration:          360.800270805s
+Start:             Nov 30 2026 12:55:10.739242800 (1796018110.739242800)
+End:               Nov 30 2026 13:01:11.539513605 (1796018471.539513605)
+Messages:          18837
+Topic information: Topic: /robot1/free_region | Type: geometry_msgs/msg/PoseArray | Count: 72 | Serialization Format: cdr
+                   Topic: /robot1/occupied_region | Type: geometry_msgs/msg/PoseArray | Count: 72 | Serialization Format: cdr
+                   Topic: /robot2/global_costmap/costmap | Type: nav_msgs/msg/OccupancyGrid | Count: 229 | Serialization Format: cdr
+                   Topic: /robot2/global_costmap/costmap_updates | Type: map_msgs/msg/OccupancyGridUpdate | Count: 0 | Serialization Format: cdr
+                   Topic: /robot2/map | Type: nav_msgs/msg/OccupancyGrid | Count: 1 | Serialization Format: cdr
+                   Topic: /robot2/navigation_status | Type: std_msgs/msg/String | Count: 1444 | Serialization Format: cdr
+                   Topic: /robot2/scan | Type: sensor_msgs/msg/LaserScan | Count: 2850 | Serialization Format: cdr
+                   Topic: /robot2/shared_obstacles | Type: geometry_msgs/msg/PoseArray | Count: 73 | Serialization Format: cdr
+                   Topic: /robot2/tf | Type: tf2_msgs/msg/TFMessage | Count: 13659 | Serialization Format: cdr
+                   Topic: /robot2/tf_static | Type: tf2_msgs/msg/TFMessage | Count: 2 | Serialization Format: cdr
+                   Topic: /shared_map_bridge/status | Type: std_msgs/msg/String | Count: 361 | Serialization Format: cdr
+                   Topic: /shared_obstacles | Type: geometry_msgs/msg/PoseArray | Count: 74 | Serialization Format: cdr
+Service:           0
+Service information: 

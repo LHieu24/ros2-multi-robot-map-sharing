@@ -1,0 +1,13 @@
+CẶP THỬ ĐIỀU HƯỚNG D01 — 30/11/2026
+Robot nhận: robot2. Hai lượt: shared OFF / ON; giữ localization, map, cấu hình điều hướng, robot nguồn và bố trí môi trường tương ứng.
+Mỗi lượt phải có bag mới bắt đầu trước khi gửi goal. Không gán thời gian trên panel của goal cũ cho nhiệm vụ mới.
+Điểm đầu và hướng (map2): CHƯA GHI
+Goal và hướng (map2): CHƯA GHI
+Vị trí hộp/vật ngoài đời và trên map: CHƯA GHI
+Robot2 trực tiếp thấy hộp tại đầu lượt: CHƯA XÁC ĐỊNH
+Thay đổi giữa hai lượt: CHƯA GHI
+OFF: CHƯA THỰC HIỆN
+ON: CHƯA THỰC HIỆN
+Đây là giao thức cặp thử, không phải kết quả. Nếu cả hai cùng thấy vật từ đầu, phép thử vẫn có thể so sánh nhưng chưa tách lợi ích quan sát từ xa. Không đặt vật tại goal hoặc ép đường không còn khoảng tránh.
+
+ĐÃ KIỂM TRA BAG: OFF có goal đi ABORTED do preemption và goal quay về SUCCEEDED; ON SUCCEEDED. Hai lượt khác điểm đầu/goal, không phải cặp đối chứng hợp lệ. Chi tiết tại ket_qua_D01.json và NHAN_XET_D01.txt.

@@ -1,0 +1,81 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# ROS / colcon outputs (kept locally when needed)
+build/
+install/
+log/
+
+# Raw recordings and videos
+*.db3
+*.db3-*
+*.mcap
+*.bag
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+**/bag/
+**/bag_*/
+
+# LaTeX intermediate files; retain source, figures and main.pdf
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.synctex.gz
+*.toc
+*.xdv
+*.bcf
+*.run.xml
+*.nav
+*.snm
+*.vrb
+*.log
+
+# Local history, editor settings and private tool configuration
+/backups/
+/.agents/
+/.codex/
+/.aws/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+*~
+*.swp
+*.swo
+
+# New two-robot session registries are generated during calibration
+/reports/map_relations/relations_test_2robots_*.json
+
+# Local-only thesis and presentation material
+/docs/khoa_luan_hoan_chinh/
+/reports/bao_ve_do_an_*/
+/reports/thuyet_trinh_*/
+/reports/tai_lieu_doc_hieu_*/
+/reports/bien_tap_*/
+**/du_phong/
+/reports/map_relations/*.lock
+
+# Local credentials and OS artifacts
+*.pem
+*.key
+*.p12
+*.pfx
+Thumbs.db
+Desktop.ini
+.coverage
+coverage.xml

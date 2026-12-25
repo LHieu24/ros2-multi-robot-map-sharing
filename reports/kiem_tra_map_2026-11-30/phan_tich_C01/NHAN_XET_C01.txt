@@ -1,0 +1,10 @@
+KIỂM TRA C01 — 30/11/2026
+Bag đã đóng đầy đủ: 360.800 s (khoảng 6 phút 1 giây), 18837 bản tin, 12 topic đăng ký. Có 229 global costmap đầy đủ, 73 snapshot robot2 và 74 snapshot tham chiếu. Topic costmap_updates không có bản tin; việc đối chiếu dùng costmap đầy đủ, không suy là mất dữ liệu khi đã có các bản đồ đầy đủ cập nhật.
+Ảnh HT-08 đã lưu nền, có hộp và sau xóa; cặp ảnh chính có Color Scheme costmap và đúng topic.
+ROI được xác định sau thu bằng hợp các tâm ô shared robot2 trong cả C01, gồm 26 vị trí. Đây là vùng mô tả dữ liệu, không phải chuẩn vị trí độc lập hay số vật cản.
+Trước khi shared xuất hiện: 23 costmap ghi nhận mọi ô ROI bằng 0. Trong khoảng shared hiện diện: 155 costmap có giá trị cực đại ROI 100. Sau snapshot shared rỗng cuối: 47 costmap đều có mọi ô ROI bằng 0. Điều này xác nhận chuỗi dữ liệu global costmap có thay đổi tại vùng shared rồi trở lại trống.
+Shared robot2: 0 -> 24 -> 26 -> 14 -> 10 -> 0 ô. Shared tham chiếu: 0 -> 11 -> 12 -> 6 -> 4 -> 0 ô. Khác số ô do chiếu/raster hóa, không phải số hộp.
+Navigation status trong bag được tổng hợp theo state tại ket_qua.json; panel RViz inactive không được dùng thay trạng thái guard/lifecycle. Feedback reached và 15 s trên ảnh không phải chỉ số nhiệm vụ C01.
+Chưa tách được đóng góp riêng shared với scan trực tiếp của robot2 hoặc nguồn khác; chưa có đối chứng OFF/ON. Đây là kiểm tra tích hợp, chưa phải chứng minh lợi ích điều hướng từ xa.
+Bag không chứa odom, plan và action status: không dùng để tính thời gian đến đích/quãng đường nhiệm vụ. Không có mốc nhấc hộp độc lập để tính thời gian xóa từ thao tác ngoài đời.
+Không chạy ROS node, không gửi goal, không phát lại bag hoặc sửa code vận hành khi phân tích.

@@ -1,0 +1,99 @@
+{
+  "offline_checks_passed": true,
+  "phase": "relations",
+  "checks": [
+    {
+      "check": "Python rclpy",
+      "passed": true
+    },
+    {
+      "check": "Python tf2_ros",
+      "passed": true
+    },
+    {
+      "check": "Python tf2_geometry_msgs",
+      "passed": true
+    },
+    {
+      "check": "Python launch_ros",
+      "passed": true
+    },
+    {
+      "check": "Python nav2_common",
+      "passed": true
+    },
+    {
+      "check": "Python sklearn",
+      "passed": true
+    },
+    {
+      "check": "Maps/configuration/registry",
+      "passed": true
+    },
+    {
+      "check": "ROS nav2_amcl",
+      "passed": true,
+      "path": "/opt/ros/jazzy/share/nav2_amcl"
+    },
+    {
+      "check": "ROS nav2_map_server",
+      "passed": true,
+      "path": "/opt/ros/jazzy/share/nav2_map_server"
+    },
+    {
+      "check": "ROS nav2_lifecycle_manager",
+      "passed": true,
+      "path": "/opt/ros/jazzy/share/nav2_lifecycle_manager"
+    },
+    {
+      "check": "ROS turtlebot4_viz",
+      "passed": true,
+      "path": "/opt/ros/jazzy/share/turtlebot4_viz"
+    }
+  ],
+  "maps": {
+    "robot1": {
+      "yaml": "/home/lh24/Do_An/maps/map_robot1.yaml",
+      "width": 143,
+      "height": 268,
+      "resolution": 0.05,
+      "version": {
+        "yaml": "3311867f607345ce6ee738a8edd98129adc61b2cd51f27db9487d95fe8216333",
+        "image": "547bd4a6942628437cde510880f47d35eafd86520a02f7ef96e2a1173033ae68"
+      }
+    },
+    "robot2": {
+      "yaml": "/home/lh24/Do_An/maps/map_robot2.yaml",
+      "width": 144,
+      "height": 259,
+      "resolution": 0.05,
+      "version": {
+        "yaml": "54bca9d5d5dc50b4d71a8eac269bf066036c740b79a156a99ac0e940dd7ae378",
+        "image": "8d064a52078622b66b5919eb6f8b673b64ac187079a8ae6620ec505cd7884326"
+      }
+    },
+    "robot3": {
+      "yaml": "/home/lh24/Do_An/maps/map_robot3.yaml",
+      "width": 117,
+      "height": 258,
+      "resolution": 0.05,
+      "version": {
+        "yaml": "df442cb3b8ca5ed7072852e0e3f14fe36c843e844572cc8d2d167b397700b90d",
+        "image": "d490df04b640eefbcd6a6efb31862593140da335106122f88af32b61c96e5894"
+      }
+    }
+  },
+  "reference": "robot1",
+  "registry": "/home/lh24/Do_An/reports/map_relations/relations_multi_2026-11-30.json",
+  "registry_exists": false,
+  "paths_to_reference": {
+    "robot1": [
+      "robot1"
+    ]
+  },
+  "missing_relations": [
+    "robot2",
+    "robot3"
+  ],
+  "scope": "Local files/packages only; verify live localization/TF/clock and DDS separately"
+}

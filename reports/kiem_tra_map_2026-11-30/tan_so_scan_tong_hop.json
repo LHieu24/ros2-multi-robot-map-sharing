@@ -1,0 +1,32 @@
+{
+  "robot1": {
+    "topic": "/robot1/scan",
+    "last_reported_average_hz": 7.798,
+    "min_interval_s": 0.062,
+    "max_interval_s": 0.215,
+    "std_interval_s": 0.02307,
+    "window": 99,
+    "source": "reports/kiem_tra_map_2026-11-30/tan_so_robot1.txt",
+    "scope": "ROS2 CLI receive rate at laptop; last cumulative window; not nominal sensor rotation frequency"
+  },
+  "robot2": {
+    "topic": "/robot2/scan",
+    "last_reported_average_hz": 7.933,
+    "min_interval_s": 0.063,
+    "max_interval_s": 0.202,
+    "std_interval_s": 0.01795,
+    "window": 99,
+    "source": "reports/kiem_tra_map_2026-11-30/tan_so_robot2.txt",
+    "scope": "ROS2 CLI receive rate at laptop; last cumulative window; not nominal sensor rotation frequency"
+  },
+  "robot3": {
+    "topic": "/robot3/scan",
+    "last_reported_average_hz": 7.823,
+    "min_interval_s": 0.087,
+    "max_interval_s": 0.174,
+    "std_interval_s": 0.00988,
+    "window": 97,
+    "source": "reports/kiem_tra_map_2026-11-30/tan_so_robot3.txt",
+    "scope": "ROS2 CLI receive rate at laptop; last cumulative window; not nominal sensor rotation frequency"
+  }
+}

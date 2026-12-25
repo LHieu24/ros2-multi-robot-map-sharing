@@ -1,0 +1,24 @@
+/robot3/rplidar_composition:
+  ros__parameters:
+    angle_compensate: true
+    auto_standby: false
+    channel_type: serial
+    flip_x_axis: false
+    frame_id: rplidar_link
+    inverted: false
+    qos_overrides:
+      /parameter_events:
+        publisher:
+          depth: 1000
+          durability: volatile
+          history: keep_last
+          reliability: reliable
+    scan_mode: ''
+    serial_baudrate: 115200
+    serial_port: /dev/RPLIDAR
+    start_type_description_service: true
+    tcp_ip: 192.0.2.1 # REDACTED: original private LAN address; archived report only
+    tcp_port: 20108
+    topic_name: scan
+    use_sim_time: false
+
